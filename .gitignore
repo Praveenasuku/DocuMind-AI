@@ -10,4 +10,10 @@ __pycache__/
 *.pyc
 
 # Mac
+.DS_Storesample.txt
+uploads/
+.env
+.venv/
+__pycache__/
+*.pyc
 .DS_Store
